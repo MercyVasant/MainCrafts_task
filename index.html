@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MainCrafts – Build Smarter with cutting-edge web design, app development, and scalable digital solutions for modern businesses." />
+  <meta name="keywords" content="MainCrafts, web design, app development, responsive, fast, scalable" />
+  <title>MainCrafts – Build Smarter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Google Fonts: Plus Jakarta Sans (body) + Playfair Display (headings) -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="MainCrafts Home">
+        <div class="logo-icon" aria-hidden="true"><i class="fa-solid fa-gem"></i></div>
+        Main<span>Crafts</span>
+      </a>
+      <input type="checkbox" id="mobile-menu" hidden />
+      <label class="hamburger hamburger-label" for="mobile-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="primary-nav" id="primary-nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-item">
+          <a href="#home" class="nav-link active" id="nav-home">Home</a>
+        </div>
+        <div class="nav-item">
+          <a href="#features" class="nav-link" id="nav-features">Features</a>
+        </div>
+        <div class="nav-item">
+          <span class="nav-link dropdown-toggle" id="nav-services" tabindex="0" role="button" aria-haspopup="true">
+            Services <i class="fa-solid fa-chevron-down chevron" aria-hidden="true"></i>
+          </span>
+          <ul class="dropdown-menu" role="menu" aria-label="Services submenu">
+            <li role="none">
+              <a href="#web-design" class="dropdown-link" id="nav-web-design" role="menuitem">
+                <i class="fa-solid fa-pen-nib" aria-hidden="true"></i>
+                <div>
+                  <div>Web Design</div>
+                  <div class="dropdown-sub">Beautiful, pixel-perfect UI</div>
+                </div>
+              </a>
+            </li>
+            <li role="none">
+              <a href="#app-development" class="dropdown-link" id="nav-app-dev" role="menuitem">
+                <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+                <div>
+                  <div>App Development</div>
+                  <div class="dropdown-sub">iOS, Android &amp; Web Apps</div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-item">
+          <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+        </div>
+        <a href="#get-started" class="btn btn-primary nav-cta" id="nav-cta">
+          <span>Get Started</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Hero section">
+      <div class="orb orb-1" aria-hidden="true"></div>
+      <div class="orb orb-2" aria-hidden="true"></div>
+      <div class="orb orb-3" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <div class="pulse" aria-hidden="true"></div>
+            Now Live — Version 2.0
+          </div>
+          <h1>Build <span class="highlight">Smarter</span><br />with MainCrafts</h1>
+          <p class="hero-tagline">
+            Transforming ideas into high-performance digital experiences. We craft web and mobile solutions that are fast, scalable, and built to impress.
+          </p>
+          <div class="hero-actions">
+            <a href="#get-started" class="btn btn-primary" id="hero-cta-primary">
+              <span>Get Started</span>
+              <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+            </a>
+            <a href="#features" class="btn btn-outline" id="hero-cta-secondary">Explore Features</a>
+          </div>
+          <div class="hero-stats" aria-label="Key statistics">
+            <div class="stat-item"><div class="stat-value">200+</div><div class="stat-label">Projects Delivered</div></div>
+            <div class="stat-item"><div class="stat-value">98%</div><div class="stat-label">Client Satisfaction</div></div>
+            <div class="stat-item"><div class="stat-value">15+</div><div class="stat-label">Industry Experts</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="float-card">
+          <div class="float-card-header">
+            <div class="float-card-icon purple"><i class="fa-solid fa-gauge-high"></i></div>
+            <div class="float-card-title">Performance Score</div>
+          </div>
+          <div class="float-card-value">99 / 100</div>
+          <div class="float-card-sub">Lighthouse Audit</div>
+          <div class="progress-bar"><div class="progress-fill" style="--target:99%"></div></div>
+        </div>
+        <div class="float-card">
+          <div class="float-card-header">
+            <div class="float-card-icon cyan"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="float-card-title">Uptime</div>
+          </div>
+          <div class="float-card-value">99.9%</div>
+          <div class="float-card-sub">Last 12 months</div>
+          <div class="progress-bar"><div class="progress-fill" style="--target:99.9%"></div></div>
+        </div>
+        <div class="float-card">
+          <div class="float-card-header">
+            <div class="float-card-icon green"><i class="fa-solid fa-users"></i></div>
+            <div class="float-card-title">Active Users</div>
+          </div>
+          <div class="float-card-value">12.4K</div>
+          <div class="float-card-sub">&#8593; 24% this month</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-label="Features section">
+      <div class="container">
+        <div class="section-center">
+          <div class="section-tag reveal"><i class="fa-solid fa-star" aria-hidden="true"></i> Why MainCrafts</div>
+          <h2 class="section-heading reveal delay-1">Everything you need to<br /><span class="gradient-text">build without limits</span></h2>
+          <p class="section-sub reveal delay-2">Engineered for performance, designed for growth. Our platform equips your team with the tools to build, launch, and scale effortlessly.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal" id="feature-fast" aria-label="Feature: Lightning Fast">
+            <div class="corner-glow" aria-hidden="true"></div>
+            <div class="card-content">
+              <div class="card-icon-wrap icon-bg-1"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+              <h3 class="card-title">Lightning Fast</h3>
+              <p class="card-desc">Optimised delivery pipelines and edge caching ensure sub-second load times globally — keeping users engaged and search rankings high.</p>
+              <div class="card-badge"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 99 Lighthouse Score</div>
+            </div>
+          </article>
+          <article class="feature-card reveal delay-1" id="feature-responsive" aria-label="Feature: Fully Responsive">
+            <div class="corner-glow" aria-hidden="true"></div>
+            <div class="card-content">
+              <div class="card-icon-wrap icon-bg-2"><i class="fa-solid fa-display" aria-hidden="true"></i></div>
+              <h3 class="card-title">Fully Responsive</h3>
+              <p class="card-desc">Pixel-perfect layouts that adapt seamlessly across every screen size — mobile, tablet, and desktop — with fluid, modern design.</p>
+              <div class="card-badge"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Mobile-First Approach</div>
+            </div>
+          </article>
+          <article class="feature-card reveal delay-2" id="feature-scalable" aria-label="Feature: Infinitely Scalable">
+            <div class="corner-glow" aria-hidden="true"></div>
+            <div class="card-content">
+              <div class="card-icon-wrap icon-bg-3"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
+              <h3 class="card-title">Infinitely Scalable</h3>
+              <p class="card-desc">Cloud-native architecture that grows with your business. Handle traffic spikes effortlessly with auto-scaling infrastructure.</p>
+              <div class="card-badge"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 99.9% Uptime SLA</div>
+            </div>
+          </article>
+          <article class="feature-card reveal delay-3" id="feature-secure" aria-label="Feature: Enterprise Secure">
+            <div class="corner-glow" aria-hidden="true"></div>
+            <div class="card-content">
+              <div class="card-icon-wrap icon-bg-4"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
+              <h3 class="card-title">Enterprise Secure</h3>
+              <p class="card-desc">End-to-end encryption, OWASP-compliant code, and regular security audits ensure your data and users stay protected.</p>
+              <div class="card-badge"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> SOC 2 Compliant</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="services" aria-label="Call to action">
+      <span id="web-design" style="position:absolute;top:-80px;display:block"></span>
+      <span id="app-development" style="position:absolute;top:-80px;display:block"></span>
+      <div class="container">
+        <div class="cta-band-inner reveal">
+          <div class="section-tag" style="margin-bottom:22px;"><i class="fa-solid fa-handshake" aria-hidden="true"></i> Ready to Launch?</div>
+          <h2>Let's build something<br /><span class="gradient-text">extraordinary together</span></h2>
+          <p>From stunning web designs to powerful mobile apps — MainCrafts delivers end-to-end digital solutions that drive real results.</p>
+          <div class="btn-group">
+            <a href="#get-started" class="btn btn-primary" id="cta-apply-now"><span>Apply Now</span><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></a>
+            <a href="#contact" class="btn btn-outline" id="cta-contact">Talk to Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo" aria-label="MainCrafts Home">
+            <div class="logo-icon" aria-hidden="true"><i class="fa-solid fa-gem"></i></div>
+            Main<span>Crafts</span>
+          </a>
+          <p>Crafting next-generation digital experiences for startups and enterprises alike. Quality, speed, and innovation — all in one studio.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" class="social-btn" id="social-twitter" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" id="social-github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-btn" id="social-linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" id="social-dribbble" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <nav class="footer-links" aria-label="Company links">
+            <a href="#home" id="footer-home">Home</a>
+            <a href="#features" id="footer-features">Features</a>
+            <a href="#services" id="footer-services">Services</a>
+            <a href="#contact" id="footer-contact">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <nav class="footer-links" aria-label="Services links">
+            <a href="#web-design" id="footer-web-design">Web Design</a>
+            <a href="#app-development" id="footer-app-dev">App Development</a>
+            <a href="#" id="footer-consulting">Consulting</a>
+            <a href="#" id="footer-seo">SEO &amp; Marketing</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <nav class="footer-links" aria-label="Legal links">
+            <a href="#" id="footer-privacy">Privacy Policy</a>
+            <a href="#" id="footer-terms">Terms of Service</a>
+            <a href="#" id="footer-cookies">Cookie Policy</a>
+            <a href="#contact" id="footer-support">Support</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">Copyright &copy; 2025 <span>MainCrafts</span>. All rights reserved.</p>
+        <nav class="footer-legal" aria-label="Legal navigation">
+          <a href="#" id="legal-privacy">Privacy Policy</a>
+          <a href="#" id="legal-terms">Terms</a>
+          <a href="#contact" id="legal-contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const header = document.getElementById('site-header');
+      window.addEventListener('scroll', () => {
+        header.classList.toggle('scrolled', window.scrollY > 40);
+      }, { passive: true });
+      const reveals = document.querySelectorAll('.reveal');
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      reveals.forEach(el => obs.observe(el));
+      const navMap = { home:'nav-home', features:'nav-features', services:'nav-services', contact:'nav-contact' };
+      const navLinks = document.querySelectorAll('.nav-link[id]');
+      const spy = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            navLinks.forEach(l => l.classList.remove('active'));
+            const t = navMap[e.target.id];
+            if (t) { const el = document.getElementById(t); if (el) el.classList.add('active'); }
+          }
+        });
+      }, { threshold: 0.4 });
+      document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
+      document.querySelectorAll('.primary-nav a').forEach(link => {
+        link.addEventListener('click', () => { const cb = document.getElementById('mobile-menu'); if (cb) cb.checked = false; });
+      });
+      setTimeout(() => {
+        document.querySelectorAll('.progress-fill').forEach(f => {
+          const t = f.style.getPropertyValue('--target') || '80%';
+          f.style.transition = 'width 1.8s cubic-bezier(0.4,0,0.2,1)';
+          f.style.width = t;
+        });
+      }, 800);
+    })();
+  </script>
+</body>
+</html>
